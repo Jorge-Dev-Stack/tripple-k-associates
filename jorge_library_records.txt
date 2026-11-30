@@ -1,0 +1,19 @@
+Record ID: LIB001
+Title: The Constitution of Kenya, 2010
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2010
+Location: Constitutional Law Shelf
+Status: Available
+Borrowed By: James
+Due Date: 11/02/2029
+
+Record ID: LIB002
+Title: Kenya Law Reports
+Resource Type: Case Law Report
+Jurisdiction: Kenya
+Publication Year: 2025
+Location: Litigation Department
+Status: Borrowed
+Borrowed By: Jorge
+Due Date: 2029-12-07
